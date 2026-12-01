@@ -1,4 +1,4 @@
-# rgrpc 0.1.2.1
+# rgrpc 0.1.3
 
 - The client's table of in-flight call types no longer leaks a symbol
   per call. It was an environment with a binding per call id
