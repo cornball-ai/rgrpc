@@ -19,6 +19,8 @@ additional issues.
 - Ubuntu 24.04, R 4.6.1, gRPC 1.51.1 (local, `--as-cran`): real build
 - GitHub Actions: Ubuntu (system gRPC), macOS (Homebrew gRPC), and
   Ubuntu without gRPC (stub build)
+- win-builder, R-devel and R-release, linking Rtools' gRPC: Status OK
+  on both
 
 ## R CMD check results
 
